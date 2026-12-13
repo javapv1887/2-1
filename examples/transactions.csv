@@ -1,0 +1,7 @@
+date,type,category,amount,memo,tags
+2024-01-01,income,salary,300000,1월 용돈,용돈
+2024-01-02,expense,rent,150000,기숙사비,고정비
+2024-01-12,expense,transport,20000,교통카드 충전,통학
+2024-01-14,expense,food,30000,"장보기, 과일과 채소","장보기,식사"
+2024-01-15,expense,food,15000,친구와 점심,"점심,식사"
+2024-02-01,expense,food,5000,아침 식사,식사
